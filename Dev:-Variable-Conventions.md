@@ -3,7 +3,7 @@ This is the variable convention used in the source code.
 | Variable Type   | Style             |
 | --------------- | ----------------- |
 | environment     | `SOME_VAR`        |
-| eadonly        | `_SOME_VAR`       |
+| readonly        | `_SOME_VAR`       |
 | local           | `some_var`        |
 | global          | `_some_var`       |
 | function return | `__function_name` |
